@@ -1,0 +1,8 @@
+name: Scenarie_3
+version: '1.0-SNAPSHOT'
+main: me.tauses.com.scenarie_3.IceBoatAdvanced
+api-version: '1.21'
+commands:
+  race:
+    description: Manage your boat race
+    usage: /race start

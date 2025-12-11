@@ -1,0 +1,13 @@
+me\tauses\com\scenarie_3\physics\BoatPhysicsManager.class
+me\tauses\com\scenarie_3\powerups\PowerupManager$1.class
+me\tauses\com\scenarie_3\ui\ActionBarTimer.class
+me\tauses\com\scenarie_3\ui\RaceScoreboard.class
+me\tauses\com\scenarie_3\powerups\PowerupType.class
+me\tauses\com\scenarie_3\race\AdvancedRaceManager.class
+me\tauses\com\scenarie_3\ai\AIRacer.class
+me\tauses\com\scenarie_3\race\AdvancedRaceData.class
+me\tauses\com\scenarie_3\IceBoatAdvanced.class
+me\tauses\com\scenarie_3\powerups\PowerupManager.class
+me\tauses\com\scenarie_3\track\DynamicIceGenerator.class
+me\tauses\com\scenarie_3\ai\AITask.class
+me\tauses\com\scenarie_3\race\AdvancedCheckPointListener.class
