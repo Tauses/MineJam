@@ -1,0 +1,6 @@
+name: Scenarie_1
+version: '1.0-SNAPSHOT'
+main: me.tauses.com.scenarie_1.Scenarie_1
+api-version: '1.21'
+author: MineJam
+description: Basic boat speed manipulation + ridable cow
