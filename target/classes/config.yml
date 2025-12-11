@@ -1,0 +1,13 @@
+checkpoints:
+  - world: world
+    x: 0
+    y: 65
+    z: 0
+  - world: world
+    x: 10
+    y: 65
+    z: 0
+  - world: world
+    x: 20
+    y: 65
+    z: 0

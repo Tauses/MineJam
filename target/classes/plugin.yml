@@ -1,0 +1,9 @@
+name: Scenarie_2
+version: '1.0-SNAPSHOT'
+main: me.tauses.com.scenarie_2.IceBoatRace
+api-version: '1.21'
+description: lav en nice båd man
+commands:
+  race:
+    description: Manage your boat race
+    usage: /race start
