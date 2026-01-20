@@ -1,7 +1,19 @@
-name: Scenarie_3
-version: '1.0-SNAPSHOT'
-main: me.tauses.com.scenarie_3.IceBoatAdvanced
-api-version: '1.21'
+name: MineRacePlugin      # Navnet på dit plugin
+version: 1.0              # Version
+main: me.tauses.com.scenarie_3.Main  # Din hovedklasse der extender JavaPlugin
+api-version: 1.21.11        # (eller versionen af Minecraft du bruger)
+
+
+# Kommandoer
 commands:
-  racer:
-    description: Start the advanced race
+  race:
+    description: Hovedkommando til racet
+    usage: /race <join|leave|start|stop|addcheckpoint|setgoal|removelastcheckpoint|checkpoints>
+    permission: race.admin
+    permission-message: "§cDu har ikke tilladelse til dette."
+
+# Permissions
+permissions:
+  race.admin:
+    description: Tilladelse til at starte/stoppe racet og opsætte checkpoints
+    default: op
