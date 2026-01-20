@@ -8,9 +8,10 @@ api-version: 1.21.11        # (eller versionen af Minecraft du bruger)
 commands:
   race:
     description: Hovedkommando til racet
-    usage: /race <join|leave|start|stop|addcheckpoint|setgoal|removelastcheckpoint|checkpoints>
+    usage: /race <join|leave|start|stop|addcheckpoint|setgoal|removelastcheckpoint|checkpoints|clearcheckpoints|cleargoal|addobstacle>
     permission: race.admin
     permission-message: "§cDu har ikke tilladelse til dette."
+    aliases: [r]
 
 # Permissions
 permissions:
